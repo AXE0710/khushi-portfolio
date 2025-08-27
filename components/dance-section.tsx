@@ -14,15 +14,15 @@ export function DanceSection() {
       icon: Award,
     },
     {
-      title: "Cultural Festival Lead",
+      title: "National Dance Championship Winner",
       description: "Choreographed and led a team of 20 dancers for Bharatnatyam performance",
-      year: "2023",
+      year: "2020",
       icon: Users,
     },
     {
-      title: "Annual Classical Recital",
+      title: "International Dance Festival",
       description: "Solo performance showcasing traditional Bharatnatyam techniques",
-      year: "2022",
+      year: "2021",
       icon: Calendar,
     },
   ]
